@@ -1,0 +1,20 @@
+# Git files
+.git
+.gitignore
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Documentation and screenshots
+README.md
+screenshots/
+
+# Environment files
+.env
+.env.*
